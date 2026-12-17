@@ -1,0 +1,13 @@
+{
+  "name": "re-zero-legend-of-lugunica",
+  "version": "1.0.0",
+  "description": "Jeu d'action-RPG 3D inspiré de Re:Zero — Monde ouvert, combat, quêtes, boss et « Retour par la Mort ». Three.js, 100% procédural.",
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "check": "node scripts/check.js"
+  },
+  "keywords": ["rezero", "threejs", "webgl", "rpg", "game", "3d"],
+  "author": "Ragi77",
+  "license": "MIT"
+}
